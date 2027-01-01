@@ -19,8 +19,9 @@ struct MenuView: View {
                     Text("Superhero finder")
                 }
                 
-                Text("App 3")
-                Text("App 4")
+                NavigationLink(destination: FavPlaces()){
+                    Text("Fav Places")
+                }
             }
         }
     }
